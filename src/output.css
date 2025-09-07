@@ -330,6 +330,9 @@
   .bg-white {
     background-color: var(--color-white);
   }
+  .bg-\[url\(\'\.\.\/assets\/images\/background-pattern-mobile\.svg\'\)\] {
+    background-image: url('../assets/images/background-pattern-mobile.svg');
+  }
   .bg-\[url\(\'\.\/assets\/images\/background-pattern-mobile\.svg\'\)\] {
     background-image: url('./assets/images/background-pattern-mobile.svg');
   }
@@ -402,6 +405,11 @@
   .sm\:w-\[70vw\] {
     @media (width >= 40rem) {
       width: 70vw;
+    }
+  }
+  .sm\:bg-\[url\(\'\.\.\/assets\/images\/background-pattern-desktop\.svg\'\)\] {
+    @media (width >= 40rem) {
+      background-image: url('../assets/images/background-pattern-desktop.svg');
     }
   }
   .sm\:bg-\[url\(\'\.\/assets\/images\/background-pattern-desktop\.svg\'\)\] {
