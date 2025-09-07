@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  @font-face {
+    font-family: "WorkSans";
+    src: url("/assets/fonts/WorkSans-VariableFont_wght.ttf") format("ttf");
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "WorkSans";
+    src: url("/assets/fonts/WorkSans-VariableFont_wght.ttf") format("ttf");
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "WorkSans";
+    src: url("/assets/fonts/WorkSans-VariableFont_wght.ttf") format("ttf");
+    font-weight: 800;
+    font-style: extra-bold;
+  }
+}
+
+@theme {
+  --breakpoint-mobile: 375px;
+  --breakpoint-desktop: 1440px;
+
+  --color-white: hsl(0, 0%, 100%);
+  --color-purple-100: hsl(257, 100%, 97%);
+  --color-purple-600: hsl(292, 50%, 49%);
+  --color-purple-950: hsl(292, 42%, 14%);
+}
+
+h2 {
+  @apply cursor-pointer font-[WorkSans] font-[600] hover:text-purple-600;
+}
+
+p {
+  @apply font-[WorkSans] font-[400] text-[16px] text-pink-200;
+}
+
+.question-answer {
+  @apply flex flex-col justify-between border-b-[1px]  border-b-purple-100;
+}
+
+img {
+  @apply w-[25px] h-[25px] cursor-pointer text-right;
+}
